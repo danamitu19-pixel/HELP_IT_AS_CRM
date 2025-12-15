@@ -1,0 +1,21 @@
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #F8F9FA;   
+}
+.dashboard-content {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+.dashboard-content h1 {
+  font-size: 28px;
+  background-color: #2F4050;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+
+}

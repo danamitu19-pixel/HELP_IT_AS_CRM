@@ -1,0 +1,86 @@
+.form-wrapper {
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+.case-header-bar h1 {
+    background-color: #2F4050; 
+    color: #FFFFFF; 
+    text-align: center; 
+    padding: 20px; 
+    margin: 0; 
+}
+.create-case-form {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;
+    padding-bottom: 20px;
+}
+.form-column {
+    flex: 1; 
+    min-width: 300px; 
+}
+.form-column h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+}
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; 
+    transition: border-color 0.2s;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #3E8AD7;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(62, 138, 215, 0.2);
+}
+.form-group textarea {
+    resize: vertical; 
+}
+.form-actions {
+    width: 100%; 
+    padding-top: 20px;
+    text-align: center;
+}
+.submit-button {
+    background-color: #3E8AD7; 
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.submit-button:hover {
+    background-color: #306eb5;
+}
+.column-divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 30px 0;
+}

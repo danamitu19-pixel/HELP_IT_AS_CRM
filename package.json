@@ -1,0 +1,23 @@
+{
+  "name": "help_it_as_crm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danamitu19-pixel/HELP_IT_AS_CRM.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danamitu19-pixel/HELP_IT_AS_CRM/issues"
+  },
+  "homepage": "https://github.com/danamitu19-pixel/HELP_IT_AS_CRM#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
