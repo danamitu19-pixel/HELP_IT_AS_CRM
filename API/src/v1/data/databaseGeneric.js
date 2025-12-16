@@ -55,7 +55,7 @@ const addCase = (caseData) => {
 const getCaseById = (id) => {
     id = parseInt(id);
     if (isNaN(id)) return null; 
-    return cases.find((cases) => cases.id === id); 
+    return cases.find((caseItem) => caseItem.id === id); 
 }
 
 const deleteCaseById = (id) => {
@@ -63,7 +63,7 @@ const deleteCaseById = (id) => {
     if (isNaN(id)) return false; 
 
     
-    const index = cases.findIndex((cases) => object.id === id);
+    const index = cases.findIndex((caseItem) => caseItem.id === id);
 
     
     if (index !== -1) {
@@ -78,7 +78,7 @@ const updateCaseById = (id, updatedCase) => {
     if (isNaN(id)) return false; 
 
    
-    const index = cases.findIndex((cases) => cases.id === id);
+    const index = cases.findIndex((caseItem) => caseItem.id === id);
     if (index !== -1) {
         cases[index] = { ...cases[index], ...updatedCase };
         return cases[index];

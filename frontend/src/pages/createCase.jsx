@@ -27,7 +27,7 @@ function CreateCase() {
     const handleSubmit = async (e) => {
         e.preventDefault();
         
-        // Example POST logic (replace with your actual endpoint)
+    
         const endpoint = "http://localhost:3000/api/v1/cases"; 
         
         try {

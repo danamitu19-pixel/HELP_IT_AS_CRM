@@ -63,10 +63,10 @@ const modifyCase = async (req, res) => {
     }
 };
 
-const removeCase = async (req, res) => {
+const removeCase = (req, res) => {
     try {   
         const { id } = req.params;
-        const success = await deleteCaseById(id);
+        const success = deleteCaseById(id);
         
         res.status(200).json({ success, message: success ? 'Case deleted successfully' : 'Case not found' });
     } catch (error) {
